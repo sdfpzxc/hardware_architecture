@@ -1,0 +1,25 @@
+# Автонормализация переводов строк
+* text=auto eol=lf
+
+# Явные типы
+*.md        text
+*.txt       text
+*.py        text
+*.html      text
+*.css       text
+*.js        text
+*.json      text
+*.yml       text
+*.yaml      text
+*.pptx      binary
+*.docx      binary
+*.xlsx      binary
+*.pdf       binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+
+# Диффы для Markdown
+*.md diff=markdown
